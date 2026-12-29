@@ -16,3 +16,6 @@ Select the file and your done
 Open Poki
 Play a game
 If a Ad comes it will be skipped
+
+# License
+This License is by GNU GENERAL PUBLIC LICENSE
