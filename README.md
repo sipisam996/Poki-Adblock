@@ -3,7 +3,7 @@
 Play Poki with Ads but Still earn in game rewards
 
 # Features
-Does Not steal your data
+Does Not steal your data and
 Bypasses Poki Ads
 
 # How to Install Step by Step
