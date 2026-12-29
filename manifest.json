@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Poki AdBlock",
+  "version": "1.0.0",
+ "icons": {
+  "16": "icon.png",
+  "32": "icon.png",
+  "48": "icon.png",
+  "128": "icon.png"
+},
+  "description": "Play Poki Without Ads And Still Earn Rewards",
+  "permissions": ["scripting"],
+  "host_permissions": ["https://poki.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://poki.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
