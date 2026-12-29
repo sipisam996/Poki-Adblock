@@ -9,7 +9,7 @@ Bypasses Poki Ads
 # How to Install Step by Step
 Git Clone this project: git clone https://github.com/sipisam996/Poki-Adblock.git
 Open chrome://extensions
-Clink on Load Unpacked
+Click on Load Unpacked
 Select the file and your done
 
 # How to use it
