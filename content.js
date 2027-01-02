@@ -1,6 +1,6 @@
 window.addEventListener("load", () => {
   console.log("[Poki Ad Blocker] Script loaded and monitoring ads...");
-  console.log("Poki AdBlock by sipisam996");
+  console.log("Poki AdBlock by sipisam996/chipi50");
 
   let adActive = false;
 
@@ -24,7 +24,7 @@ window.addEventListener("load", () => {
       const elements = document.querySelectorAll("div");
       for (const el of elements) {
         if (el.textContent.trim() === "We’ll be back after this short break") {
-          el.textContent = "Poki AdBlock by sipisam996";
+          el.textContent = "Poki AdBlock by sipisam996/chipi50";
           break;
         }
       }
