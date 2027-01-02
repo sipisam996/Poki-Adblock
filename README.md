@@ -25,7 +25,11 @@ Play Poki with Ads but Still earn in game rewards
 
 # How to use it
 1.Open Poki
+
+
 2.Play a game
+
+
 3.If a Ad comes it will be skipped
 
 # License
