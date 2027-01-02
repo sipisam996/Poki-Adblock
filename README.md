@@ -10,9 +10,17 @@ Play Poki with Ads but Still earn in game rewards
 
 # How to Install Step by Step
 1.Git Clone this project: git clone https://github.com/sipisam996/Poki-Adblock.git
+
+
 2.Open chrome://extensions
-3.Turn on Developer Mode 
+
+
+3.Turn on Developer Mode
+
+
 4.Click on Load Unpacked
+
+
 5.Select the file and your done
 
 # How to use it
